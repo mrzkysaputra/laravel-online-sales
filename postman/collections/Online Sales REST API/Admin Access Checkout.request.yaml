@@ -1,0 +1,10 @@
+$kind: http-request
+url: "{{base_url}}/checkout"
+method: POST
+headers:
+  Accept: application/json
+auth:
+  type: bearer
+  credentials:
+    token: "{{admin_token}}"
+order: 13000
