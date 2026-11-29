@@ -1,0 +1,9 @@
+$kind: http-request
+name: Admin/Orders
+url: "{{base_url}}/admin/orders"
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: "{{admin_token}}"
+order: 6000

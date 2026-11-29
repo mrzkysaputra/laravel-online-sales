@@ -1,0 +1,19 @@
+$kind: http-request
+name: admin/orders/{{order_id}}/status
+url: "{{base_url}}/admin/orders/{{order_id}}/status"
+method: PATCH
+headers:
+  Content-Type: application/json
+  Accept: application/json
+body:
+  type: json
+  content: '{"status":"shipped"}'
+auth:
+  type: bearer
+  credentials:
+    token: "{{admin_token}}"
+scripts:
+  - type: afterResponse
+    code: ""
+    language: text/javascript
+order: 8000
